@@ -200,7 +200,7 @@ export const ChatbotPage: React.FC<ChatbotPageProps> = ({ onNavigate }) => {
   const exportFeedback = () => {
     if (!report) return;
     const payload = {
-      platform: 'The Learning Path — SpeakMate AI',
+      platform: 'English Practice Website — SpeakMate AI',
       situation: situation.title,
       level: progress.cefrLevel,
       date: new Date().toISOString(),

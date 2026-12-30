@@ -57,7 +57,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
             <figure className="overflow-hidden rounded-3xl border border-parchment-border bg-parchment-warm p-2 shadow-paper">
               <img
                 src="./assets/hero-learning-path.jpg"
-                alt="The Learning Path campus illustration"
+                alt="English Practice Website campus illustration"
                 className="aspect-[16/10] w-full rounded-2xl object-cover"
               />
             </figure>

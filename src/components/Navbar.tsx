@@ -41,7 +41,7 @@ export const Navbar: React.FC<NavbarProps> = ({ route, onNavigate }) => {
             <Compass className="h-4 w-4 stroke-[1.75]" />
           </span>
           <span className="font-editorial text-[17px] font-semibold tracking-tight text-ink">
-            The Learning Path
+            English Practice Website
           </span>
         </button>
 

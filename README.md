@@ -1,4 +1,4 @@
-# The Learning Path — Gamified English Speaking Platform
+# English Practice Website — Gamified English Speaking Platform
 
 **Final-Year University Showcase Project**  
 **Theme:** *Teaching Speaking Skills to Schoolchildren Through Digital Gamified Tools (Basic General Education, Grades 5–9, English as a Foreign Language)*  

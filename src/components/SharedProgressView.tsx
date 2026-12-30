@@ -175,7 +175,7 @@ export const SharedProgressView: React.FC<SharedProgressViewProps> = ({
             Earned Badges ({snapshot.b.length})
           </h2>
           {snapshot.b.length === 0 ? (
-            <p className="text-xs text-ink-muted">Just getting started on The Learning Path!</p>
+            <p className="text-xs text-ink-muted">Just getting started on English Practice Website!</p>
           ) : (
             <div className="flex flex-wrap gap-2">
               {snapshot.b.map((id) => {
@@ -253,7 +253,7 @@ export const SharedProgressView: React.FC<SharedProgressViewProps> = ({
           onClick={onEnterApp}
           className="tactile-btn rounded-2xl bg-forest px-7 py-3.5 text-sm text-emeraldMint shadow-btn-forest hover:bg-forest-light"
         >
-          Try The Learning Path Yourself
+          Try English Practice Website Yourself
         </button>
       </div>
     </div>

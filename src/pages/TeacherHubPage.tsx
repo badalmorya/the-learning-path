@@ -44,7 +44,7 @@ export const TeacherHubPage: React.FC = () => {
 
   const exportThesisPack = () => {
     const pack = {
-      project: 'The Learning Path — Final-Year University Showcase',
+      project: 'English Practice Website — Final-Year University Showcase',
       theme: 'Teaching Speaking Skills to Schoolchildren Through Digital Gamified Tools (Grades 5–9, EFL)',
       exportedAt: new Date().toISOString(),
       learnerSnapshot: progress,

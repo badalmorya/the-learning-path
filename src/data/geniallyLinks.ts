@@ -79,7 +79,7 @@ export const BADGES: BadgeDef[] = [
   {
     id: 'first-step',
     title: 'Pathfinder',
-    description: 'Complete your first speaking activity on The Learning Path.',
+    description: 'Complete your first speaking activity on English Practice Website.',
     icon: 'Compass',
     accent: 'emerald',
     xpBonus: 25,
