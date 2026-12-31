@@ -5,6 +5,7 @@ import { ProgressProvider } from './context/ProgressContext';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { ToastStack } from './components/ToastStack';
+import { StardustCanvas } from './components/StardustCanvas';
 import { AIReadinessModal } from './components/AIReadinessModal';
 import { SharedProgressView } from './components/SharedProgressView';
 import { PageTransition } from './components/Motion';
@@ -57,6 +58,7 @@ function AppShell() {
 
   return (
     <div className="flex min-h-screen flex-col">
+      <StardustCanvas />
       <Navbar route={route} onNavigate={navigate} />
       <main className="flex-1">
         <AnimatePresence mode="wait">
