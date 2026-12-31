@@ -30,7 +30,7 @@ export const Navbar: React.FC<NavbarProps> = ({ route, onNavigate }) => {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-parchment-border/80 bg-parchment/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-white/70 bg-white/60 shadow-[0_4px_24px_-16px_rgba(27,59,49,0.12)] backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
         {/* Wordmark */}
         <button
